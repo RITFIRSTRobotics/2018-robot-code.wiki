@@ -1,13 +1,21 @@
 Welcome to the 2018-robot-code wiki!
 
 [documentation sheet 01](docs/picon-doc01.pdf "doc1")
+
 [documentation sheet 02](docs/picon-doc02.pdf "doc2")
+
 [documentation sheet 03](docs/picon-doc03.pdf "doc3")
+
 [documentation sheet 04](docs/picon-doc04.pdf "doc4")
+
 [documentation sheet 05](docs/picon-doc05.pdf "doc5")
+
 [documentation sheet 06](docs/picon-doc06.pdf "doc6")
+
 [documentation sheet 07](docs/picon-doc07.pdf "doc7")
+
 [documentation sheet 08](docs/picon-doc08.pdf "doc8")
+
 
 
 Notes for setting up the Picon Zero and i2c on the Raspberry Pi Zero W.
